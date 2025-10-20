@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-size: clamp(1rem, 0.5rem+2vw, 3  rem);
+  font-family: "Montserrat", sans-serif;
+  background: #F5F5F5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Roboto", sans-serif;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+/* header */
+header nav ul {
+    display: flex;
+    gap: 10px;
+    width: fit-content;
+    margin: 3vw auto;
+    background: #F7F7F7;
+    border: 2px solid #D9D9D9;
+    border-radius: 50px;
+}
+header nav ul li a {
+    display: block;
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+header nav ul li a.atual {
+    background: #1E1E1E;
+    color: white;
+}
+
+/* banner */
+.banner span {
+    font-weight: bold;
+}
+.banner strong {
+    font-weight: bold;
+}
+.banner {
+    padding: 5vw;
+}
+.banner h1 {
+    font-size: 2rem;
+    margin: 0 0 5vw 0;
+}
+.banner p {
+    color: #757575;
+}
