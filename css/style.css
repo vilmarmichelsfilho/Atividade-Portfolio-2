@@ -1,12 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 body {
-  font-size: clamp(1rem, 0.5rem+2vw, 3  rem);
-  font-family: "Montserrat", sans-serif;
-  background: #F5F5F5;
+    font-size: clamp(0.7rem, calc(0.5rem+2vw, 3rem));
+    font-family: "Montserrat", sans-serif;
+    background: #F5F5F5;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: "Roboto", sans-serif;
 }
 
@@ -25,11 +30,13 @@ header nav ul {
     border: 2px solid #D9D9D9;
     border-radius: 50px;
 }
+
 header nav ul li a {
     display: block;
     padding: 5px 10px;
     border-radius: 50px;
 }
+
 header nav ul li a.atual {
     background: #1E1E1E;
     color: white;
@@ -39,16 +46,98 @@ header nav ul li a.atual {
 .banner span {
     font-weight: bold;
 }
+
 .banner strong {
     font-weight: bold;
 }
+
 .banner {
     padding: 5vw;
 }
+
 .banner h1 {
     font-size: 2rem;
     margin: 0 0 5vw 0;
 }
+
 .banner p {
     color: #757575;
+}
+
+/* posts */
+.posts>ul {
+    padding: 0 5vw 0 5vw;
+}
+
+.posts>ul>li {
+    padding: 5vw 5vw 5vw 5vw;
+    background: white;
+    outline: 2px solid #E5E5E5;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.posts>ul>li p {
+    color: #757575;
+}
+
+.posts>ul>li img {
+    max-width: 100%;
+}
+
+.posts>ul>li h2 {
+    font-size: 1.7rem;
+    font-weight: bold;
+    margin-bottom: 2vw;
+}
+
+.posts>ul>li ul{
+    margin-top: 3vw;
+    display: flex;
+    gap: 10px;
+}
+
+.posts>ul>li ul li {
+    background: #F5F5F5;
+    padding: 2vw 2vw 2vw 2vw;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* pezao */
+footer p {
+    background: white;
+    text-align: center;
+    width: 90vw;
+    padding: 3vw 0;
+    outline: 1px solid #C2C2C2;
+    color: #7C7C7C;
+    border-radius: 20px;
+    margin: 3vw auto;
+}
+
+@media only screen and (min-width: 992px) {
+    .banner, .posts > ul {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: 1400px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+    .banner h1 {
+        font-size: 3rem;
+    }
+    .banner p {
+        font-size: 1.3rem;
+    }
+    .posts > ul > li {
+        margin: 0;
+    }
+    footer p {
+        max-width: 1400px;
+        margin: 0 auto;
+        border-radius: 50px;
+        margin-top: 20px;
+    }
 }
